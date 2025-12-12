@@ -1,0 +1,110 @@
+  <!DOCTYPE html>
+        <html lang="en">
+        <head>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+            <title>ANM MOVIE — CinemaHub Hub</title>
+            <!-- Link to the shared site styles -->
+            <link rel="stylesheet" href="public/css/style.css">
+            <link rel="stylesheet" href="public/css/auth.css">
+            <style>
+                /* Small override to keep the original background look */
+                body {
+                    background-image: url('illustration-anime-city.jpg');
+                    background-repeat: no-repeat;
+                    background-attachment: fixed;
+                    background-size: cover;
+                }
+                .hub {
+                    background: rgba(0,0,0,0.6);
+                    min-height: 100vh;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    padding: 40px 20px;
+                }
+                .card {
+                    max-width: 1000px;
+                    width: 100%;
+                    padding: 30px;
+                    border-radius: 12px;
+                    background: linear-gradient(180deg, rgba(10,10,10,0.9), rgba(6,6,6,0.85));
+                    box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+                    color: #fff;
+                }
+                .hub-grid {
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    gap: 20px;
+                    align-items: start;
+                }
+                .hub-hero img { max-width: 100%; border-radius: 8px; }
+                .links a { display:block; margin:10px 0; }
+                .small { color: #bfbfbf; font-size: 0.95rem }
+                @media (max-width: 800px) {
+                    .hub-grid { grid-template-columns: 1fr; }
+                }
+            </style>
+        </head>
+        <body>
+            <div class="hub">
+                <div class="card">
+                    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;">
+                        <div>
+                            <h1 style="margin:0">ANM MOVIE</h1>
+                            <p class="small">Central hub — links to the CinemaHub app (browse, auth, admin, player)</p>
+                        </div>
+                        <div>
+                            <a href="home.html" class="btn btn-primary">Open Site</a>
+                        </div>
+                    </div>
+
+                    <div class="hub-grid">
+                        <div>
+                            <section class="hub-hero">
+                                <h2>New Release — SKY LORD</h2>
+                                <img src="illustration-anime-city.jpg" alt="Sky Lord poster">
+                                <p class="small">Journey into the story of a boy on a quest to save his mother and discover himself.</p>
+                                <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap;">
+                                    <a href="browse.html" class="btn btn-secondary">Browse Movies</a>
+                                    <a href="login.html" class="btn btn-primary">Login</a>
+                                    <a href="register.html" class="btn btn-secondary">Register</a>
+                                </div>
+                            </section>
+                        </div>
+
+                        <div>
+                            <section>
+                                <h3>Quick Links</h3>
+                                <div class="links">
+                                    <a href="home.html">Home (hero, featured)</a>
+                                    <a href="browse.html">Browse / Search</a>
+                                    <a href="admin.html">Admin Dashboard (requires admin login)</a>
+                                    <a href="login.html">Login</a>
+                                    <a href="register.html">Register</a>
+                                    <a href="public/js/api.js">API helper (public/js/api.js)</a>
+                                    <a href="public/css/style.css">Main Styles (public/css/style.css)</a>
+                                </div>
+
+                                <h3 style="margin-top:18px">Developer Actions</h3>
+                                <p class="small">To run the local server and test the full app, open a terminal in the project folder and run:</p>
+                                <pre style="background:#0b0b0b;padding:10px;border-radius:6px;color:#ddd">npm install
+        npm run dev</pre>
+
+                                <p class="small">Notes:</p>
+                                <ul class="small">
+                                    <li>The server serves `public/` statically — CSS/JS are under `public/`</li>
+                                    <li>SQLite is in-memory by default; restart clears data unless switched to file DB</li>
+                                    <li>Use the <strong>Register</strong> page to create an account, then mark that user as admin in the DB (or ask me to seed an admin)</li>
+                                </ul>
+                            </section>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Include site scripts so this hub can exercise API helpers if opened via server -->
+            <script src="public/js/api.js"></script>
+            <script src="public/js/home.js"></script>
+        </body>
+        </html>

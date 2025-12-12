@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CinemaHub - Premium Movie Streaming & Download Platform</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <i class="fas fa-film"></i>
+                <span>CinemaHub</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="browse.html" class="nav-link">Browse</a></li>
+                <li><a href="#" class="nav-link" id="adminLink">Admin Panel</a></li>
+                <li><a href="#" class="nav-link" id="profileLink">Profile</a></li>
+                <li><a href="#" class="nav-link" id="logoutLink">Logout</a></li>
+                <li><a href="login.html" class="nav-link" id="loginLink">Login</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Unlimited Entertainment</h1>
+            <p>Stream and download your favorite movies anytime, anywhere</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" id="getStartedBtn">Get Started</button>
+                <button class="btn btn-secondary" onclick="window.location.href='browse.html'">Browse Movies</button>
+            </div>
+        </div>
+        <div class="hero-background">
+            <div class="hero-gradient"></div>
+            <i class="fas fa-film"></i>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <div class="search-container">
+            <input type="text" class="search-input" id="searchInput" placeholder="Search movies by title, genre, or year...">
+            <button class="btn btn-search" id="searchBtn">
+                <i class="fas fa-search"></i> Search
+            </button>
+        </div>
+    </section>
+
+    <!-- Featured Movies -->
+    <section class="featured-section">
+        <div class="container">
+            <h2 class="section-title">Featured Movies</h2>
+            <div class="movies-grid" id="featuredMovies">
+                <div class="loading-spinner">
+                    <i class="fas fa-circle-notch"></i> Loading...
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Movies -->
+    <section class="latest-section">
+        <div class="container">
+            <h2 class="section-title">Latest Releases</h2>
+            <div class="movies-grid" id="latestMovies">
+                <div class="loading-spinner">
+                    <i class="fas fa-circle-notch"></i> Loading...
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container">
+            <h2 class="section-title">Why Choose CinemaHub?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-play-circle"></i>
+                    <h3>Stream Instantly</h3>
+                    <p>High-quality streaming with adaptive bitrate technology for smooth playback</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-download"></i>
+                    <h3>Download & Watch Offline</h3>
+                    <p>Save your favorite movies and watch them anytime, anywhere without internet</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-lock"></i>
+                    <h3>Secure & Private</h3>
+                    <p>Your account and viewing data are protected with enterprise-grade security</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-star"></i>
+                    <h3>Personalized Experience</h3>
+                    <p>AI-powered recommendations based on your viewing history and preferences</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Multi-Device Support</h3>
+                    <p>Watch on your smartphone, tablet, laptop, or smart TV - sync everywhere</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Community & Reviews</h3>
+                    <p>Rate movies, read reviews, and connect with other movie enthusiasts</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section">
+        <div class="container">
+            <h2 class="section-title">Flexible Subscription Plans</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Free Trial</h3>
+                    <p class="price">$0<span>/month</span></p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> Stream in HD</li>
+                        <li><i class="fas fa-check"></i> Limited downloads</li>
+                        <li><i class="fas fa-check"></i> Ad-supported</li>
+                        <li><i class="fas fa-times"></i> Premium content</li>
+                    </ul>
+                    <button class="btn btn-primary" onclick="window.location.href='login.html'">Start Free Trial</button>
+                </div>
+                <div class="pricing-card featured">
+                    <span class="badge">Most Popular</span>
+                    <h3>Premium</h3>
+                    <p class="price">$9.99<span>/month</span></p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> Stream in 4K</li>
+                        <li><i class="fas fa-check"></i> Unlimited downloads</li>
+                        <li><i class="fas fa-check"></i> Ad-free experience</li>
+                        <li><i class="fas fa-check"></i> All premium content</li>
+                    </ul>
+                    <button class="btn btn-primary">Subscribe Now</button>
+                </div>
+                <div class="pricing-card">
+                    <h3>Family Plan</h3>
+                    <p class="price">$14.99<span>/month</span></p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> 4 simultaneous streams</li>
+                        <li><i class="fas fa-check"></i> 4K streaming</li>
+                        <li><i class="fas fa-check"></i> Unlimited downloads</li>
+                        <li><i class="fas fa-check"></i> Parental controls</li>
+                    </ul>
+                    <button class="btn btn-primary" onclick="window.location.href='login.html'">Get Family Plan</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <h2>Stay Updated</h2>
+            <p>Subscribe to get notified about new releases and exclusive content</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4><i class="fas fa-film"></i> CinemaHub</h4>
+                    <p>Your ultimate destination for premium movies and entertainment</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="browse.html">Browse Movies</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#support">Contact Support</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms of Service</a></li>
+                        <li><a href="#copyright">Copyright Notice</a></li>
+                        <li><a href="#dmca">DMCA</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#youtube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CinemaHub. All rights reserved. | Licensed Content Only</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/home.js"></script>
+</body>
+</html>
